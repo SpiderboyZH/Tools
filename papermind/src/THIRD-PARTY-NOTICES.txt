@@ -1,4 +1,4 @@
-PaperMind 4.2.0
+PaperMind 4.2.1
 
 PDFsharp 1.50.5147
 https://www.nuget.org/packages/PDFsharp/1.50.5147
