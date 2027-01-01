@@ -1,0 +1,21 @@
+# Runtime, generated releases and local validation outputs
+/PaperMind-*.exe
+/Desktop/
+/Releases/
+/src/check/
+/src/Releases/
+/src/project.zip
+/src/*.log
+/src/*.png
+!/src/logo.png
+# Optional local tests. Keep out of the public source tree and source archive.
+/src/bad.pdf
+/src/columns.pdf
+/src/sample.pdf
+/src/scanned.pdf
+/src/scan-en.pdf
+/src/journal.pdf
+/src/dense.pdf
+/src/Verify.cs
+/src/CloudVerify.cs
+/src/ChatVerify.cs

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "youdaoMinimumMs": 1100,
+  "terms": [
+    "chronic endometritis = 慢性子宫内膜炎",
+    "endometrial stromal cells = 子宫内膜基质细胞",
+    "endometrial epithelial cells = 子宫内膜上皮细胞",
+    "endometrial receptivity array = 子宫内膜容受性检测",
+    "endometrial receptivity = 子宫内膜容受性",
+    "window of implantation = 着床窗口期",
+    "recurrent implantation failure = 反复胚胎着床失败"
+  ],
+  "prompts": {
+    "逐句翻译": "按顺序逐句中英对照，保留数字、单位、缩写与不确定措辞，不补写省略的句子。"
+  }
+}
